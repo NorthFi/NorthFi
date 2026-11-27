@@ -18,6 +18,24 @@
 
 ---
 
+<p align="center">
+  <a href="#featured-engineering-projects">Featured projects</a> ·
+  <a href="#repository-directory">Project directory</a> ·
+  <a href="#current-development-focus">Development focus</a> ·
+  <a href="#technical-focus">Technical expertise</a>
+</p>
+
+## Start here
+
+| If you need to... | Start with |
+| --- | --- |
+| Explore ISP management software | [NetForge](https://github.com/NorthFi/NetForge) |
+| Build repeatable RouterOS configurations | [MikroTik Scripting](https://github.com/NorthFi/MikroTik-Scripting) |
+| Organize and reuse router scripts | [MikroTik Script Manager v2](https://github.com/NorthFi/mikrotik-script-manager-v2-py) |
+| Work with IP networks and subnet design | [Advanced Subnet Calculator](https://github.com/NorthFi/advanced-subnet-calculator-py) |
+| Administer remote systems | [SSH Commander](https://github.com/NorthFi/ssh-commander-py) |
+| Build a virtualization lab | [Proxmox References](https://github.com/NorthFi/proxmox-references) |
+
 ## Featured engineering projects
 
 | Project | Engineering focus |
@@ -30,6 +48,10 @@
 | [RF Sector & Backhaul Planner](https://github.com/NorthFi/rf-sector-backhaul-planner) | RF site planning, sector layouts, antenna selection, link budgets and engineering exports (restricted repository) |
 
 ## Repository directory
+
+Browse the complete public project collection by discipline, or [view repositories on GitHub](https://github.com/NorthFi?tab=repositories).
+
+<!-- public-directory:start -->
 
 ### Networking and RouterOS
 
@@ -71,12 +93,14 @@
 | [Unreal Engine](https://github.com/NorthFi/Unreal-Engine) | Learning notes and experiments |
 | [Godot](https://github.com/NorthFi/Godot) | Game development workspace |
 
+<!-- public-directory:end -->
+
 ## Current development focus
 
 - ISP/WISP operations: customer management, RADIUS, billing, ticketing and network inventory.
 - RF engineering: sector migration planning, backhaul design, antenna and equipment selection.
-- Network automation: RouterOS script libraries, offline configuration builders, configuration backups and controlled fleet operations.
-- Infrastructure: Linux and Windows automation, secure remote administration, monitoring, virtualization and self-hosted services.
+- Network automation: RouterOS script libraries, offline configuration builders, OSPF topology and cost planning, configuration backups and controlled fleet operations.
+- Infrastructure: Linux and Windows automation, secure remote administration, monitoring, virtualization, multi-tenant game server management and self-hosted services.
 - Application development: unified communications, workflow automation and maintainable web applications.
 - Embedded systems and game development: hardware experiments, reusable gameplay systems and interactive browser experiences.
 
@@ -100,6 +124,25 @@ Some work is maintained in restricted repositories. The development focus above 
 - Document assumptions, dependencies, deployment procedures and failure modes.
 - Test infrastructure changes in an isolated environment before production use.
 - Prioritize security, recoverability, debuggability and long-term maintainability.
+
+## Working with these projects
+
+- Check the repository README and default branch for prerequisites, setup instructions and development status.
+- Treat network configuration examples as lab material until reviewed against the target hardware, firmware and topology.
+- Open issues in the relevant repository with reproducible steps, expected behavior and sanitized diagnostic output. Never include credentials, customer data or private network exports.
+- Prefer small, reviewable changes with clear rollback instructions for infrastructure tooling.
+
+## Profile maintenance
+
+The [read-only directory auditor](tools/check-profile.py) compares the public project directory against GitHub's public repository API, reports missing, stale and duplicate entries, and exits nonzero on discrepancies or API failures. It does not require a token or modify files.
+
+Run from a clone of this repository using Python 3:
+
+```bash
+python tools/check-profile.py
+```
+
+The featured section may include explicitly identified restricted work; the audited directory lists active public repositories only. Repository counts are intentionally not hard-coded.
 
 ## Other interests
 
